@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Jogo de Adivinhação": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
